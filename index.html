@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Covenant Match — Account Deletion & Privacy Policy</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --purple: #6B21A8;
+    --purple-light: #F3E8FF;
+    --purple-mid: #9333EA;
+    --dark: #1F2937;
+    --gray: #6B7280;
+    --border: #E5E7EB;
+    --bg: #FDFCFB;
+    --card-bg: #FFFFFF;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--dark);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .header {
+    background: linear-gradient(135deg, var(--purple) 0%, var(--purple-mid) 100%);
+    padding: 3rem 1.5rem 2.5rem;
+    text-align: center;
+    color: white;
+  }
+
+  .header h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 2.2rem;
+    font-weight: 400;
+    margin-bottom: 0.3rem;
+    letter-spacing: -0.02em;
+  }
+
+  .header p {
+    font-size: 0.95rem;
+    opacity: 0.85;
+  }
+
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 4rem;
+  }
+
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+
+  .card-delete {
+    border-left: 4px solid var(--purple-mid);
+  }
+
+  h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.5rem;
+    color: var(--purple);
+    margin-bottom: 1rem;
+    font-weight: 400;
+  }
+
+  h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--dark);
+    margin: 1.4rem 0 0.5rem;
+  }
+
+  p, li {
+    font-size: 0.95rem;
+    color: #374151;
+    margin-bottom: 0.6rem;
+  }
+
+  ul, ol {
+    padding-left: 1.4rem;
+    margin-bottom: 1rem;
+  }
+
+  li { margin-bottom: 0.4rem; }
+
+  .steps {
+    list-style: none;
+    padding-left: 0;
+    counter-reset: step;
+  }
+
+  .steps li {
+    counter-increment: step;
+    position: relative;
+    padding-left: 2.8rem;
+    margin-bottom: 1rem;
+    min-height: 2rem;
+  }
+
+  .steps li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 2rem;
+    height: 2rem;
+    background: var(--purple-light);
+    color: var(--purple);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 0.85rem;
+  }
+
+  .badge {
+    display: inline-block;
+    background: var(--purple-light);
+    color: var(--purple);
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.2rem 0.7rem;
+    border-radius: 20px;
+    margin-bottom: 0.8rem;
+  }
+
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.9rem;
+  }
+
+  .data-table th {
+    text-align: left;
+    padding: 0.6rem 0.8rem;
+    background: var(--purple-light);
+    color: var(--purple);
+    font-weight: 600;
+    border-bottom: 2px solid var(--border);
+  }
+
+  .data-table td {
+    padding: 0.5rem 0.8rem;
+    border-bottom: 1px solid var(--border);
+    color: #374151;
+  }
+
+  .data-table tr:last-child td { border-bottom: none; }
+
+  .contact-box {
+    background: var(--purple-light);
+    border-radius: 8px;
+    padding: 1.2rem 1.5rem;
+    text-align: center;
+    margin-top: 1rem;
+  }
+
+  .contact-box a {
+    color: var(--purple);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .contact-box a:hover { text-decoration: underline; }
+
+  .footer {
+    text-align: center;
+    padding: 2rem 1.5rem;
+    color: var(--gray);
+    font-size: 0.85rem;
+    border-top: 1px solid var(--border);
+    max-width: 720px;
+    margin: 0 auto;
+  }
+
+  @media (max-width: 600px) {
+    .header h1 { font-size: 1.7rem; }
+    .card { padding: 1.4rem; }
+    h2 { font-size: 1.3rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>✡ Covenant Match</h1>
+  <p>Faith-Based Dating Within Your Church Community</p>
+</div>
+
+<div class="container">
+
+  <!-- ACCOUNT DELETION -->
+  <div class="card card-delete">
+    <span class="badge">Account Deletion</span>
+    <h2>How to Delete Your Account</h2>
+    <p>You can permanently delete your Covenant Match account and all associated data directly from the app. No need to contact us — it's fully self-service.</p>
+
+    <h3>Steps to Delete Your Account</h3>
+    <ol class="steps">
+      <li>Open the Covenant Match app on your device.</li>
+      <li>Tap the <strong>Settings</strong> icon (gear icon) in the navigation bar.</li>
+      <li>Scroll to the bottom of the Settings screen.</li>
+      <li>Tap <strong>"Delete Account"</strong> (shown in red).</li>
+      <li>Select a reason for leaving (this helps your pastor improve the community). You may also choose "Other" and provide optional details.</li>
+      <li>Confirm deletion when prompted. Your account will be permanently deleted.</li>
+    </ol>
+
+    <h3>What Gets Deleted</h3>
+    <table class="data-table">
+      <thead>
+        <tr><th>Data Type</th><th>Action</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Profile information (name, bio, preferences)</td><td>Permanently deleted</td></tr>
+        <tr><td>Profile photos</td><td>Permanently deleted</td></tr>
+        <tr><td>Chat messages</td><td>Permanently deleted</td></tr>
+        <tr><td>Match history</td><td>Permanently deleted</td></tr>
+        <tr><td>Church membership</td><td>Removed</td></tr>
+        <tr><td>Firebase authentication account</td><td>Deleted (may require re-sign-in if session is stale)</td></tr>
+        <tr><td>Departure reason (e.g., "Taking a break")</td><td>Retained in church history for pastor visibility</td></tr>
+      </tbody>
+    </table>
+
+    <p>Account deletion is <strong>permanent and irreversible</strong>. If you wish to use Covenant Match again in the future, you will need to create a new account with a valid church invite code.</p>
+  </div>
+
+  <!-- PRIVACY POLICY -->
+  <div class="card">
+    <span class="badge">Privacy Policy</span>
+    <h2>Privacy Policy</h2>
+    <p><em>Last updated: May 2026</em></p>
+
+    <h3>Introduction</h3>
+    <p>Covenant Match ("we," "our," or "the app") is a faith-based dating application designed for church communities. This privacy policy explains how we collect, use, and protect your personal information.</p>
+
+    <h3>Information We Collect</h3>
+    <ul>
+      <li><strong>Account information:</strong> Name, email address, and password (stored securely via Firebase Authentication).</li>
+      <li><strong>Profile information:</strong> Bio, age, denomination preferences, and other details you choose to provide.</li>
+      <li><strong>Photos:</strong> Profile photos you upload, which are reviewed by your church pastor before being visible to other members.</li>
+      <li><strong>Church affiliation:</strong> Your church membership, linked via your pastor's invite code.</li>
+      <li><strong>Messages:</strong> Private chat messages exchanged with other members within the app.</li>
+      <li><strong>Camera access:</strong> Used solely for capturing profile photos. We do not access your camera for any other purpose.</li>
+      <li><strong>Usage data:</strong> Basic app interaction data for performance and reliability improvements.</li>
+    </ul>
+
+    <h3>How We Use Your Information</h3>
+    <ul>
+      <li>To create and maintain your account and profile.</li>
+      <li>To connect you with other verified singles within your church community.</li>
+      <li>To enable matching and private messaging between members.</li>
+      <li>To allow your pastor to manage the church community (member list, reports, photo review).</li>
+      <li>To improve app performance and fix issues.</li>
+    </ul>
+
+    <h3>Who Can See Your Information</h3>
+    <ul>
+      <li><strong>Other church members:</strong> Your profile (name, photos, bio) is visible only to verified members of your church on Covenant Match.</li>
+      <li><strong>Your pastor:</strong> Can see basic member information and reported content for community management. Pastors <strong>cannot</strong> read your private messages.</li>
+      <li><strong>No one else:</strong> Your profile is never visible to the general public, other churches, or external parties.</li>
+    </ul>
+
+    <h3>Data Sharing</h3>
+    <p>We do <strong>not</strong> sell, rent, or share your personal data with third parties for advertising or marketing purposes. Your data is stored securely on Google Firebase infrastructure and is only accessed for app functionality.</p>
+
+    <h3>Data Security</h3>
+    <p>All data transmitted between your device and our servers is encrypted in transit using industry-standard TLS/HTTPS protocols. Data at rest is secured by Google Firebase's enterprise-grade security infrastructure.</p>
+
+    <h3>Data Retention</h3>
+    <p>Your data is retained for as long as your account is active. When you delete your account, all personal data is permanently removed as described in the Account Deletion section above. A limited record of your departure (name, date, and reason) may be retained in your church's member history for pastoral oversight.</p>
+
+    <h3>Your Rights</h3>
+    <ul>
+      <li>You can view and edit your profile information at any time within the app.</li>
+      <li>You can delete your account and all associated data at any time (see Account Deletion above).</li>
+      <li>You can contact us to request information about the data we hold about you.</li>
+    </ul>
+
+    <h3>Children's Privacy</h3>
+    <p>Covenant Match is intended for users aged 18 and older. We do not knowingly collect information from anyone under the age of 18. If we learn that we have collected data from a minor, we will delete it promptly.</p>
+
+    <h3>Changes to This Policy</h3>
+    <p>We may update this privacy policy from time to time. Changes will be posted on this page with an updated revision date. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+
+    <div class="contact-box">
+      <p><strong>Questions or concerns?</strong></p>
+      <p>Contact us at <a href="mailto:covenantmatchapp@gmail.com">covenantmatchapp@gmail.com</a></p>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  &copy; 2026 Covenant Match. All rights reserved.
+</div>
+
+</body>
+</html>
